@@ -1,0 +1,18 @@
+# Data
+historical_data.csv
+fear_greed_index.csv
+*.csv
+
+# Web
+trading-dashboard/node_modules/
+trading-dashboard/dist/
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# OS
+.DS_Store
+Thumbs.db
